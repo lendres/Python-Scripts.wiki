@@ -1,5 +1,5 @@
 # Install Python
-Go to [python.org](python.org)) and download the installers for the Python versions you require.
+Go to [python.org](python.org) and download the installers for the Python versions you require.
 
 # Setup the Directory Structure
 - Locate your Python folder.  By default it is located in: `%localappdata%\Programs\Python`
