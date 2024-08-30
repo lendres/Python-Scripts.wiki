@@ -35,7 +35,7 @@ DEACTIVATE
 - Activate is a convenient way to run the `envs/<name>/scripts/activate.bat` file.
 - To deactivate an environment in the terminal, run `deactivate` in the usual manner.  There isn't a script for `deactivate`, it is the built in command.
 
-## Listing
+## Listing/Interrogating
 To list the environments use:
 ```batch
 LISTENVS
@@ -47,3 +47,10 @@ To list the Python versions use:
 LISTPYTHONVERSIONS
 ```
 - The output is the versions you use for `arg2` of `CREATEENV`.
+
+## Additional
+To launch a command prompt use:
+```batch
+OPENCOMMANDPROMPT
+```
+- The primary use case of this batch file is to double click on it from file explorer.  This will open a command prompt with the current directory set to the directory the file is located in.
